@@ -1,6 +1,6 @@
 SCHEDULE
 
-• Enter text and assets for all section, Create-a-proposal, and Sign-in pages
+• Enter text and assets for all section, Create-a-proposal, Registration, and Sign-in pages
 
 
 • Heroku staging branch
