@@ -9,3 +9,9 @@ The passage of the measure allows the City of Portland to collect a 1% percent s
 During the initiative campaign it'd been said that the Fund would generate around 30 million dollars annually and now analysts have estimated it could be more like 54 to 71 million dollars a year. The measure has the potential to be a model for other cities, and Hardesty compared its potential impact to the Oregon Bottle Bill, which created a deposit redeemable upon return, and really increased the recycling of all those containers.
 
 [City laying groundwork for Clean Energy Fund - January 08, 2019](https://pamplinmedia.com/pt/9-news/416548-318697-city-laying-groundwork-for-clean-energy-fund)
+
+Portland Clean Energy Community Benefits Fund, Portland Clean Energy Fund, PCEF, or, colloquially, "pee-seff", is housed in the Bureau of Planning and Sustainability — it is possible that it could be housed in a different bureau later but they are in the process of creating and hiring four staff positions at BPS to manage, coordinate, reach out to the community, and do performance metrics for the fund. https://www.portlandoregon.gov/bps/78729 
+
+Andrea Durbin will be the new Executive Director of Portland Bureau of Planning and Sustainability https://www.portlandoregon.gov/bps/article/713200
+
+Their first job announcement: Program Manager - Portland Clean Energy Community Benefits Fund https://www.governmentjobs.com/careers/portlandor/jobs/2364503/program-manager-portland-clean-energy-community-benefits-fund-coordinator-iii
