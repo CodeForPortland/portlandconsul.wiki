@@ -12,8 +12,8 @@ During the initiative campaign it'd been said that the Fund would generate aroun
 
 CITY OF PORTLAND MAKING IT HAPPEN
 
-Portland Clean Energy Community Benefits Fund, Portland Clean Energy Fund, PCEF, or, colloquially, "pee-seff", is housed in the Bureau of Planning and Sustainability — it is possible that it could be housed in a different bureau later but they are in the process of creating and hiring four staff positions at BPS to manage, coordinate, reach out to the community, and do performance metrics for the fund. https://www.portlandoregon.gov/bps/78729 
+[Portland Clean Energy Community Benefits Fund](https://www.portlandoregon.gov/bps/78729), Portland Clean Energy Fund, PCEF, or, colloquially, "pee-seff", is housed in the Bureau of Planning and Sustainability — it is possible that it could be housed in a different bureau later but they are in the process of creating and hiring four staff positions at BPS to manage, coordinate, reach out to the community, and do performance metrics for the fund.
 
-Andrea Durbin will be the new Executive Director of Portland Bureau of Planning and Sustainability https://www.portlandoregon.gov/bps/article/713200
+Andrea Durbin will be the new [Executive Director of Portland Bureau of Planning and Sustainability](https://www.portlandoregon.gov/bps/article/713200) 
 
-Their first job announcement: Program Manager, Portland Clean Energy Community Benefits Fund https://www.governmentjobs.com/careers/portlandor/jobs/2364503/program-manager-portland-clean-energy-community-benefits-fund-coordinator-iii
+Their first job announcement: [Program Manager](https://www.governmentjobs.com/careers/portlandor/jobs/2364503/program-manager-portland-clean-energy-community-benefits-fund-coordinator-iii), Portland Clean Energy Community Benefits Fund 
