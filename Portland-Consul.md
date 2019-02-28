@@ -1,6 +1,6 @@
 HISTORY 
 
-Commissioner Jo Ann Hardesty helped lead the Portland Clean Energy Fund initiative. As a former Representative in the Oregon Legislature she understood what a law could do. After her 1995–2001 term, she worked with a group to register voters and somewhere along the line she started to look into the disparity in financing for energy efficiency assistance available for homeowners through Energy Trust of Oregon and for people who don't have a home that qualifies.
+Commissioner [Jo Ann Hardesty](https://en.wikipedia.org/wiki/Jo_Ann_Hardesty) helped lead the Portland Clean Energy Fund initiative. As a former Representative in the Oregon Legislature she understood what a law could do. After her 1995–2001 term, she worked with a group to register voters and somewhere along the line she started to look into the disparity in financing for energy efficiency assistance available for homeowners through Energy Trust of Oregon and for people who don't have a home that qualifies.
 
 The initiative process to create the Portland Clean Energy Fund was a massive work of coalition building among under represented communities, creating a network of hubs, working with leaders of local nonprofits to raise awareness, funds, support — all while wrangling a legal challenge (that's the tactic opponents often use against a ballot initiative, get it tied up in court, stall them out so that when it's finally approved the organizers don't have enough time to collect signatures). She emphasized the ability to know who the opposition will be and what they'll do. And to counter with eyeball to eyeball community meetings, house parties, talking with people where they are. She said it was important to get out in advance of the opposition, a year out, talking with people even when they didn't have the legal text of the measure.
 
@@ -14,6 +14,6 @@ CITY OF PORTLAND MAKING IT HAPPEN
 
 [Portland Clean Energy Community Benefits Fund](https://www.portlandoregon.gov/bps/78729), Portland Clean Energy Fund, PCEF, or, colloquially, "pee-seff", is housed in the Bureau of Planning and Sustainability — it is possible that it could be housed in a different bureau later but they are in the process of creating and hiring four staff positions at BPS to manage, coordinate, reach out to the community, and do performance metrics for the fund.
 
-Andrea Durbin will be the new [Executive Director of Portland Bureau of Planning and Sustainability](https://www.portlandoregon.gov/bps/article/713200) 
+Andrea Durbin is the new [Executive Director of Portland Bureau of Planning and Sustainability](https://www.portlandoregon.gov/bps/article/713200) 
 
 Their first job announcement: [Program Manager](https://www.governmentjobs.com/careers/portlandor/jobs/2364503/program-manager-portland-clean-energy-community-benefits-fund-coordinator-iii), Portland Clean Energy Community Benefits Fund 
