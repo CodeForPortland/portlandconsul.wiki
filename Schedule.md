@@ -1,5 +1,7 @@
 ROADMAP
 
+• Dockerize so it's possible for volunteers to contribute
+
 • Enter text and assets for all section, Create-a-proposal, Registration, and Sign-in pages
 
 
