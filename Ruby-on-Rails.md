@@ -1,0 +1,1 @@
+The goal of this guide is to present a set of best practices and style prescriptions for Ruby on Rails 4 development. It's a complementary guide to the already existing community-driven Ruby coding style guide. https://github.com/rubocop-hq/rails-style-guide
