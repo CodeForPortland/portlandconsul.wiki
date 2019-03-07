@@ -1,0 +1,1 @@
+This Ruby style guide recommends best practices so that real-world Ruby programmers can write code that can be maintained by other real-world Ruby programmers. https://github.com/rubocop-hq/ruby-style-guide
